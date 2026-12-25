@@ -1,6 +1,6 @@
 {
-  "name": "Virar App (PWA instalável)",
-  "short_name": "Virar App",
+  "name": "SK Jurídico HTML",
+  "short_name": "SK Jurídico",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
